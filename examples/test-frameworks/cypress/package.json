@@ -1,0 +1,31 @@
+{
+  "name": "automation-testing-course",
+  "version": "1.0.0",
+  "description": "Навчальний курс автоматизованого тестування з Cypress",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "test": "cypress run",
+    "test:pom": "cypress run --spec 'cypress/e2e/POM/**/*'",
+    "test:bdd": "cypress run --spec 'cypress/e2e/BDD/**/*'"
+  },
+  "keywords": [
+    "cypress",
+    "testing",
+    "automation",
+    "pom",
+    "bdd",
+    "cucumber"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "cypress": "^15.0.0",
+    "cypress-cucumber-preprocessor": "^4.3.1"
+  },
+  "cypress-cucumber-preprocessor": {
+    "nonGlobalStepDefinitions": false,
+    "step_definitions": "cypress/support/step-definitions/"
+  }
+}
+

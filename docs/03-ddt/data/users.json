@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "username": "tomsmith",
+    "password": "SuperSecretPassword!",
+    "expected": "success",
+    "description": "Валідний користувач для успішного логіну"
+  },
+  {
+    "id": 2,
+    "username": "invalid_user",
+    "password": "wrong_password",
+    "expected": "error",
+    "description": "Невалідні дані для тестування помилки"
+  },
+  {
+    "id": 3,
+    "username": "tomsmith",
+    "password": "wrong_password",
+    "expected": "error",
+    "description": "Валідний username, але невалідний password"
+  },
+  {
+    "id": 4,
+    "username": "",
+    "password": "SuperSecretPassword!",
+    "expected": "error",
+    "description": "Порожнє поле username"
+  },
+  {
+    "id": 5,
+    "username": "tomsmith",
+    "password": "",
+    "expected": "error",
+    "description": "Порожнє поле password"
+  }
+]
+
